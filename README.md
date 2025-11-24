@@ -1,0 +1,1 @@
+Project skeleton generated. Paste App.jsx from canvas.
